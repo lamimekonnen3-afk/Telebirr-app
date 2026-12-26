@@ -1,0 +1,432 @@
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script><div class="phone-container">
+  <!-- 1. HOME SCREEN -->
+  <section id="screen-home" class="screen active">
+    <!-- Top Brand Bar -->
+  <header class="brand-bar brand-bar-img-wrap">
+  <img
+    src="https://i.postimg.cc/brPwvzrq/Screenshot-20261226-152442-Gallery.jpg"
+    alt="ethio telecom and telebirr"
+    class="brand-bar-img"
+  />
+</header>
+
+
+
+    <!-- Green Balance Header -->
+    <div class="hero-section">
+      <div class="hero-top">
+        <div class="user-info">
+          <div class="avatar-circle"></div>
+          <span class="user-name">Selam, Lami</span>
+        </div>
+        <div class="hero-controls">
+          <svg class="control-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" stroke="#fff" stroke-width="2" fill="none"/><line x1="16" y1="16" x2="21" y2="21" stroke="#fff" stroke-width="2"/></svg>
+          <svg class="control-icon" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7" stroke="#fff" stroke-width="2" fill="none"/><path d="M10 19a2 2 0 0 0 4 0" stroke="#fff" stroke-width="2" fill="none"/></svg>
+          <span class="lang-selector">Eng ▾</span>
+        </div>
+      </div>
+
+      <div class="balance-box">
+        <div class="balance-title" onclick="toggleBalance()">
+          Balance (ETB)
+          <svg id="eye-main" class="eye-icon" viewBox="0 0 24 24">
+            <path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12z" stroke="#ffffff" stroke-width="2" fill="none"/>
+            <circle cx="12" cy="12" r="2.5" fill="#ffffff"/>
+          </svg>
+        </div>
+        <div class="balance-amount" id="main-balance" onclick="toggleBalance()">******</div>
+        <div class="sub-balances">
+          <div class="sub-bal-item">
+            <span class="sub-bal-label">Endekise (ETB)
+              <svg class="eye-icon-small" viewBox="0 0 24 24"><path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12z" stroke="#ffffff" stroke-width="2" fill="none"/><circle cx="12" cy="12" r="2.5" fill="#ffffff"/></svg>
+            </span>
+            <span class="sub-bal-val">200.00</span>
+          </div>
+          <div class="sub-bal-item">
+            <span class="sub-bal-label">Reward (ETB)
+              <svg class="eye-icon-small" viewBox="0 0 24 24"><path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12z" stroke="#ffffff" stroke-width="2" fill="none"/><circle cx="12" cy="12" r="2.5" fill="#ffffff"/></svg>
+            </span>
+            <span class="sub-bal-val" id="reward-val">******</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="orange-ribbon">ONE APP FOR ALL YOUR NEEDS!</div>
+
+    <!-- Grid 1 (First 8 tiles) -->
+    <div class="services-grid">
+      <div class="service-tile" onclick="openSendMenu()">
+        <div class="tile-icon-wrapper">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7bc143" stroke-width="2">
+            <rect x="3" y="8" width="18" height="12" rx="2"/>
+            <path d="M12 12V3m0 0l-3 3m3-3l3 3"/>
+            <circle cx="16" cy="14" r="1" fill="#7bc143"/>
+          </svg>
+        </div>
+        <div class="tile-label">Send Money</div>
+      </div>
+      <div class="service-tile">
+        <span class="promo-badge">Up to 35%</span>
+        <div class="tile-icon-wrapper">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7bc143" stroke-width="2">
+            <rect x="4" y="10" width="16" height="10" rx="1"/>
+            <path d="M12 10v10M4 14h16M8 6l4 4 4-4"/>
+          </svg>
+        </div>
+        <div class="tile-label">Airtime/Buy Package</div>
+      </div>
+      <div class="service-tile">
+        <div class="tile-icon-wrapper">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7bc143" stroke-width="2">
+            <rect x="3" y="8" width="18" height="12" rx="2"/>
+            <circle cx="12" cy="7" r="4"/>
+            <path d="M12 5v4m-2-2h4"/>
+          </svg>
+        </div>
+        <div class="tile-label">Cash In/Out</div>
+      </div>
+      <div class="service-tile">
+        <div class="tile-icon-wrapper logo-circle zemen">
+          <span class="zemen-text">ዘመን<br>GEBEYA</span>
+        </div>
+        <div class="tile-label">Zemen GEBEYA</div>
+      </div>
+      <div class="service-tile">
+        <div class="tile-icon-wrapper dashen-box">
+          <span class="dashen-text">ዳሽን</span>
+        </div>
+        <div class="tile-label">Financial Service With Dashen</div>
+      </div>
+      <div class="service-tile">
+        <div class="tile-icon-wrapper logo-circle cbe">
+          <span class="cbe-text">CBE</span>
+        </div>
+        <div class="tile-label">Financial Service With CBE</div>
+      </div>
+      <div class="service-tile">        <div class="tile-icon-wrapper siinqee-box">
+          <span class="siinqee-text">Siinqee</span>
+        </div>
+        <div class="tile-label">Financial Service With Siinqee</div>
+      </div>
+      <div class="service-tile">
+        <div class="tile-icon-wrapper">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7bc143" stroke-width="2">
+            <path d="M3 10l9-6 9 6M4 10h16M6 10v8M10 10v8M14 10v8M18 10v8M3 19h18"/>
+          </svg>
+        </div>
+        <div class="tile-label">Transfer to Bank</div>
+      </div>
+    </div>
+
+    <!-- FAYDA Banner -->
+    <div class="fayda-banner-wrap">
+  <img
+    src="https://i.postimg.cc/tJH6bNyS/Screenshot-20261226-155324-telebirr.jpg"
+    alt="Link your telebirr with FAYDA"
+    class="fayda-banner-img"
+  />
+</div>
+
+    <div class="carousel-dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+    </div>
+
+    <div class="transaction-link">Transaction Details &gt;</div>
+
+    <!-- Grid 2 (Lower tiles) -->
+    <div class="services-grid">
+      <div class="service-tile">
+        <div class="tile-icon-wrapper awash-box">
+          <div class="awash-inner"></div>
+        </div>
+        <div class="tile-label">Financial Service with Awash</div>
+      </div>
+      <div class="service-tile">
+        <div class="tile-icon-wrapper">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7bc143" stroke-width="2">
+            <path d="M4 10h16l-1.5-5h-13L4 10zM5 10v9h14v-9M9 19v-5h6v5"/>
+          </svg>
+        </div>
+        <div class="tile-label">Pay for Merchant</div>
+      </div>
+      <div class="service-tile">
+        <div class="tile-icon-wrapper logo-circle tele-ev">
+          <span class="ev-text">tbv</span>
+        </div>
+        <div class="tile-label">teleEV Charging</div>
+      </div>
+      <div class="service-tile">
+        <div class="tile-icon-wrapper mc-box">
+          <span class="mc-red"></span><span class="mc-orange"></span>
+        </div>
+        <div class="tile-label">Mastercard</div>
+      </div>
+      <div class="service-tile">
+        <div class="tile-icon-wrapper expo-box">EXPO</div>
+        <div class="tile-label">ZemenGEBEYA Gena Expo, 2019</div>
+      </div>
+      <div class="service-tile">
+        <div class="tile-icon-wrapper traffic-box">YY</div>
+        <div class="tile-label">AA Traffic Penalty Payment</div>
+      </div>
+      <div class="service-tile">
+        <div class="tile-icon-wrapper traffic-box">YY</div>
+        <div class="tile-label">AATMA Parking Payment</div>
+      </div>
+      <div class="service-tile">
+        <div class="tile-icon-wrapper">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7bc143" stroke-width="2">
+            <circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>
+          </svg>
+        </div>
+        <div class="tile-label">More</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Scan QR & Pin -->
+  <div class="scan-floating-wrapper" id="floating-scan">
+    <button class="scan-button">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+        <path d="M4 8V5a1 1 0 0 1 1-1h3M20 8V5a1 1 0 0 0-1-1h-3M4 16v3a1 1 0 0 0 1 1h3M20 16v3a1 1 0 0 1-1 1h-3M4 12h16"/>
+      </svg>
+      Scan QR
+    </button>
+  </div>
+  <div class="fab-map-pin" id="floating-pin">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="#7bc143">
+      <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+    </svg>
+  </div>
+
+  <!-- Bottom Nav -->
+  <nav class="bottom-nav">
+    <div class="nav-item active">
+      <svg viewBox="0 0 24 24"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Home</span>
+    </div>
+    <div class="nav-item">      <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
+      <span>Payment</span>
+    </div>
+    <div class="nav-item">
+      <svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>
+      <span>Apps</span>
+    </div>
+    <div class="nav-item">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+      <span>Engage</span>
+    </div>
+    <div class="nav-item">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg>
+      <span>Account</span>
+    </div>
+  </nav>
+
+  <!-- Send Money Overlay Popover -->
+  <div class="overlay" id="menu-overlay" onclick="closeSendMenu(event)">
+    <div class="menu-popover">
+      <button onclick="openRecipientScreen()">
+        <svg class="popover-icon" viewBox="0 0 24 24" fill="none" stroke="#7bc143" stroke-width="2">
+          <rect x="3" y="8" width="18" height="12" rx="2"/><path d="M12 12V3m0 0l-3 3m3-3l3 3"/><circle cx="12" cy="14" r="1.5"/>
+        </svg>
+        To Individual
+      </button>
+      <button onclick="closeSendMenu(); alert('To Group feature')">
+        <svg class="popover-icon" viewBox="0 0 24 24" fill="none" stroke="#7bc143" stroke-width="2">
+          <rect x="3" y="8" width="18" height="12" rx="2"/><path d="M12 12V3m0 0l-3 3m3-3l3 3"/><circle cx="12" cy="14" r="1.5"/>
+        </svg>
+        To Group
+      </button>
+    </div>
+  </div>
+      <!-- 2. SEND MONEY: RECIPIENT SCREEN -->
+  <section id="screen-recipient" class="screen">
+    <div class="appbar">
+      <button class="back-btn" onclick="go('screen-home')">←</button>
+      <span>Send Money to Individual</span>
+    </div>
+
+    <div class="promo-banner">
+      <div class="banner-content">
+        <div class="banner-sub">ethio telecom • telebirr</div>
+        <div class="banner-title">Link your <span class="highlight">telebirr</span></div>
+        <div class="banner-desc">with <strong>FAYDA</strong></div>
+      </div>
+      <div class="banner-badge">FAYDA ID</div>
+    </div>
+    <div class="carousel-dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+    </div>
+
+    <div class="form-card">
+      <div class="field-label">Please Enter Mobile Number</div>
+      <div class="phone-input-box">
+        <strong>+251</strong>
+        <input id="phone-input" type="text" readonly placeholder="9XXXXXXXX" maxlength="9" onclick="togglePhoneKeypad(true)" />
+        <span onclick="pastePhone()">📋</span>
+        <span onclick="alert('Contacts (prototype)')">👤</span>
+      </div>
+
+      <div class="field-label" style="margin-top:12px;">Recipient Name</div>
+      <input id="recipient-name-input" class="name-input-box" type="text" placeholder="Enter receiver name" oninput="updatePhoneBtn()" />
+
+      <button id="btn-next-phone" class="primary-btn blue disabled" onclick="proceedToAmount()">Next</button>
+    </div>
+
+    <div class="form-card">
+      <div class="recent-header">
+        <span>Recent</span>
+        <span style="cursor:pointer;" onclick="clearRecents()">🗑</span>
+      </div>
+      <div id="recent-list" class="recent-empty-note">No recent transfers yet.</div>
+    </div>
+
+    <div class="keypad" id="phone-keypad">
+      <button class="key" onclick="pressPhone('1')">1</button>
+      <button class="key" onclick="pressPhone('2')">2</button>
+      <button class="key" onclick="pressPhone('3')">3</button>
+      <button class="key" onclick="pressPhone('4')">4</button>
+      <button class="key" onclick="pressPhone('5')">5</button>
+      <button class="key" onclick="pressPhone('6')">6</button>
+      <button class="key" onclick="pressPhone('7')">7</button>
+      <button class="key" onclick="pressPhone('8')">8</button>
+      <button class="key" onclick="pressPhone('9')">9</button>
+      <button class="key" onclick="clearPhone()">C</button>
+      <button class="key" onclick="pressPhone('0')">0</button>
+      <button class="key" onclick="backspacePhone()">⌫</button>
+    </div>
+  </section>
+
+  <!-- 3. SEND MONEY: AMOUNT SCREEN -->
+  <section id="screen-amount" class="screen">
+    <div class="appbar">
+      <button class="back-btn" onclick="go('screen-recipient')">←</button>
+      <span>Send Money</span>
+    </div>
+
+    <div class="form-card recipient-summary">
+      <div class="recipient-avatar" id="amt-avatar">L</div>
+      <div>
+        <div id="recipient-name-display" class="recipient-title">Lami</div>
+        <div id="recipient-phone-display" class="recipient-sub">251917406816</div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <div class="field-label">Amount</div>
+      <div class="amount-line">
+        <strong id="amount-display" class="amount-value"></strong>
+        <span class="amount-unit">(ETB)</span>
+      </div>
+      <input id="note-input" class="note-input" type="text" placeholder="Add notes(optional)" />
+    </div>
+
+    <div class="keypad amount-pad">
+      <button class="key" onclick="pressAmt('1')">1</button>
+      <button class="key" onclick="pressAmt('2')">2</button>
+      <button class="key" onclick="pressAmt('3')">3</button>
+      <button class="key" onclick="backspaceAmt()">⌫</button>
+      <button class="key" onclick="pressAmt('4')">4</button>
+      <button class="key" onclick="pressAmt('5')">5</button>
+      <button class="key" onclick="pressAmt('6')">6</button>
+      <button class="key ok-key" id="btn-ok-amt" onclick="openConfirmSheet()">OK</button>
+      <button class="key" onclick="pressAmt('7')">7</button>
+      <button class="key" onclick="pressAmt('8')">8</button>
+      <button class="key" onclick="pressAmt('9')">9</button>      <button class="key" onclick="pressAmt('0')">0</button>
+      <button class="key" onclick="pressAmt('.')">.</button>
+      <button class="key" onclick="clearAmt()">C</button>
+    </div>
+  </section>
+
+  <!-- 4. SEND MONEY: RECEIPT SCREEN -->
+  
+
+      <!-- 4. SEND MONEY: RECEIPT SCREEN -->
+  <section id="screen-receipt" class="screen receipt-screen">
+    <div class="receipt-bar">
+      <button type="button" class="receipt-action" onclick="alert('Receipt saved (prototype)')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/>
+        </svg>
+        Download
+      </button>
+      <button type="button" class="receipt-action" onclick="alert('Share receipt (prototype)')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+          <path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/>
+        </svg>
+        Share
+      </button>
+    </div>
+
+    <div class="receipt-top">
+      <div class="check-circle">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+      </div>
+      <div class="receipt-status">Successful</div>
+      <div class="receipt-amt" id="rcpt-total">-2.00 <span>(ETB)</span></div>
+    </div>
+
+    <div class="receipt-details">
+      <div class="kv"><span>Transaction Time:</span><span id="rcpt-time"></span></div>      <div class="kv"><span>Transaction Type:</span><span>Transfer Money</span></div>
+      <div class="kv"><span>Transaction To:</span><span id="rcpt-to"></span></div>
+      <div class="kv"><span>Transaction Number:</span><span id="rcpt-tx"></span></div>
+      <div class="kv"><span>Service Fee:</span><span id="rcpt-fee"></span></div>
+
+      <button type="button" class="receipt-qr-btn" onclick="alert('QR Code (prototype)')">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/>
+          <rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm0-4h3"/>
+        </svg>
+        <span>QR Code</span>
+      </button>
+    </div>
+
+        <div class="receipt-banner-wrap">
+      <img
+        src="https://i.postimg.cc/jjJxQWnv/Screenshot-20261226-151407-Gallery.jpg"
+        alt="Zemen GEBEYA - Where Ethiopia Shops Digitally"
+        class="receipt-banner-img"
+      />
+    </div>
+
+
+    <div class="receipt-footer">
+      <button class="receipt-finished-btn" onclick="go('screen-home')">Finished</button>
+    </div>
+  </section>
+
+
+  <!-- 5. CONFIRM BOTTOM SHEET -->
+  <div class="overlay" id="confirm-overlay" onclick="closeConfirm(event)">
+    <div class="sheet" onclick="event.stopPropagation()">
+      <div class="sheet-header">
+        <strong>Send Money to <span id="cfm-name"></span></strong>
+        <button class="back-btn" onclick="closeConfirm()">✕</button>
+      </div>
+      <div class="sheet-total" id="cfm-total">0.00<span>ETB</span></div>
+
+      <div class="sheet-card">
+        <div class="sheet-row"><span>Original Amount</span><strong id="cfm-orig">0.00ETB</strong></div>
+        <div class="sheet-row"><span>Service fee</span><strong id="cfm-fee">0.00ETB</strong></div>
+      </div>
+
+      <div class="sheet-card">
+        <div class="sheet-row">
+          <span>Balance <small id="cfm-bal">(Available Balance:12.95ETB)</small></span>
+          <span class="check-mark">✓</span>
+        </div>
+      </div>
+
+      <div id="cfm-error" class="sheet-error"></div>
+      <button id="btn-send-confirm" class="primary-btn green" onclick="completeTransfer()">Send</button>
+    </div>
+  </div>
+
+</div>
